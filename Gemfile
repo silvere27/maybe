@@ -56,8 +56,8 @@ gem "jbuilder"
 # OAuth & API Security
 gem "doorkeeper"
 gem "rack-attack", "~> 6.6"
-gem "faraday"
-gem "faraday-retry"
+gem "faraday", ">= 2.14.1"
+gem "faraday-retry", ">= 2.4.0"
 gem "faraday-multipart"
 gem "inline_svg"
 gem "octokit"
@@ -68,7 +68,7 @@ gem "csv"
 gem "redcarpet"
 gem "stripe"
 gem "intercom-rails"
-gem "plaid"
+gem "plaid", ">= 42.0.0"
 gem "rotp", "~> 6.3"
 gem "rqrcode", "~> 3.0"
 gem "activerecord-import"
@@ -79,7 +79,7 @@ gem "aasm"
 gem "after_commit_everywhere", "~> 1.0"
 
 # AI
-gem "ruby-openai"
+gem "ruby-openai", ">= 8.2.0"
 
 group :development, :test do
   gem "debug", platforms: %i[mri windows]
